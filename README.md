@@ -1,25 +1,32 @@
-# ChatD20
+<p align="center"><img src="https://abud7.com/chat/abud7-logo.png" width="80" height="80" alt="ChatD20"></p>
+<h1 align="center">ChatD20</h1>
 
-## العربية
+إذا تبث على تويتش وكيك وتيك توك بنفس الوقت، افتح ChatD20 وخلك على شات واحد. بعد التثبيت، ادخل «حسابي» وأضف القنوات اللي تبث عليها.
 
-ChatD20 تطبيق لويندوز يجمع شات Twitch وKick وTikTok LIVE في نافذة واحدة. تابع رسائل المشاهدين وأحداث قنواتك أثناء البث، واربط Streamlabs إذا تبي تظهر التبرعات في الشات وسجل الأحداث.
+Streaming on Twitch, Kick, and TikTok LIVE at the same time? Keep one chat window open for all three. Add your channels under **My account** to get started.
 
-[تحميل ChatD20 لويندوز 64 بت](https://abud7.com/download/windows)
+**[تحميل لويندوز · Download for Windows (x64)](https://abud7.com/download/windows)**
 
-- **الشات المشترك** — اضغط على بطاقة قناة لعرض رسائلها وأحداثها معًا، أو اعرض كل القنوات. رتّب لوحات الشات والأحداث ومعلومات الجلسة بالطريقة اللي تناسب شاشتك.
-- **الشات داخل البث** — خصّص شكل الرسائل، ثم أضف رابط الشات كمصدر متصفح في برنامج البث عشان يشوفه جمهورك.
-- **شاشة الختام** — اعرض أسماء المشاركين والداعمين في جلسة البث، واختر أقسام الشكر ورتّبها.
+## الشات المشترك · Combined chat
 
-بعد التثبيت، افتح «حسابي» وأضف القنوات اللي تستخدمها. تقدر تفحص التحديثات من داخل التطبيق، ويتحقق ChatD20 من توقيع كل تحديث قبل تثبيته.
+رسالة من كيك، اشتراك من تويتش، وهدية من تيك توك تظهر قدامك بترتيب وصولها. إذا فاتك اسم اللي أهدى، تلقاه في سجل الأحداث. وتقدر تضغط على بطاقة القناة عشان تعرض شاتها وأحداثها لحالها.
 
-## English
+Read messages from all your channels as they come in. Missed who sent a gift? Find it in the event log. Select a channel to see just its chat and events, or connect Streamlabs to see tips alongside them.
 
-ChatD20 is a Windows app that brings Twitch, Kick, and TikTok LIVE chat into one window. Follow messages and channel events while you stream, and connect Streamlabs to see tips in chat and in the event log.
+![الشات المشترك يعرض رسائل واشتراكات وهدايا من منصات مختلفة](https://abud7.com/chat/abud7-chat-events.png?v=cc5157c942)
 
-[Download ChatD20 for 64-bit Windows](https://abud7.com/download/windows)
+## الشات داخل البث · Chat overlay
 
-- **Combined chat** — Select a channel card to filter both messages and events, or view all channels together. Arrange chat, events, and session stats to fit your screen.
-- **Chat overlay** — Customize how messages look, then add the overlay URL as a browser source in your streaming software so viewers can see chat on stream.
-- **Stream credits** — Thank the people who took part in your stream. Choose which sections to show and the order they appear in.
+هذا اللي يشوفه المشاهد. انسخ رابط «الشات داخل البث» وأضفه كمصدر متصفح في برنامج البث. اختَر مكانه في المشهد وحجم الخط اللي ينقري فوق لعبتك.
 
-After installation, open **My account** and add the channels you use. You can check for updates in the app. ChatD20 verifies each update’s signature before installing it.
+This is the audience’s view. Add the overlay URL as a browser source in your streaming software, place it over the scene, and adjust the text size to suit your game.
+
+![رسائل المشاهدين وتنبيه ريد فوق مشهد البث](https://abud7.com/chat/abud7-obs-scene.png?v=9b5ecf4d11)
+
+## شاشة الختام · Stream credits
+
+قبل ما تقفل البث، اعرض أسماء اللي شاركوا في الجلسة. تقدر تبدأ باللي أهدوا اشتراكات، وبعدهم الداعمين، وتخفي أي قسم ما تبغاه. وتحت كل اسم تظهر المنصة اللي جاء منها.
+
+Close your stream with the names from that session. Put gift subs first, follow with tips and gifts, or hide a section altogether. Each name has its platform underneath.
+
+![شاشة الختام تعرض إهداءات الاشتراكات وأسماء الداعمين](https://abud7.com/chat/abud7-credits.png?v=18b817d786)
