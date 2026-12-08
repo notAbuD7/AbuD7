@@ -5,7 +5,7 @@
 
 Streaming on Twitch, Kick, and TikTok LIVE at the same time? Keep one chat window open for all three. Add your channels under **My account** to get started.
 
-**[تحميل لويندوز · Download for Windows (x64)](https://abud7.com/download/windows)**
+[![تحميل لويندوز من Microsoft Store](https://abud7.com/chat/chatd20-windows-store.svg)](https://get.microsoft.com/installer/download/9MX5R6GZLJ7N)
 
 ## الشات المشترك · Combined chat
 
